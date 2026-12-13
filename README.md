@@ -1,0 +1,1 @@
+This a template of a scratcher. You can scratch it by dragging your mouse on it. After releasing, the cover will go back. It was made for another game. It only works on unity. It is made done with sprite mask. It is very simple and easy to understand. 
